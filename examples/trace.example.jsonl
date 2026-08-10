@@ -1,0 +1,8 @@
+{"provider":"openai","model":"gpt-4o","input_tokens":1200,"output_tokens":600,"timestamp":"2026-02-01T08:15:00Z","duration_ms":1100}
+{"provider":"openai","model":"gpt-4o-mini","input_tokens":8000,"output_tokens":3200,"timestamp":"2026-02-01T09:42:10Z","duration_ms":420}
+{"provider":"anthropic","model":"claude-3-5-sonnet","input_tokens":2500,"output_tokens":1800,"timestamp":"2026-02-01T18:05:00Z","duration_ms":2100}
+{"provider":"openai","model":"gpt-4o","input_tokens":900,"output_tokens":450,"timestamp":"2026-02-02T11:20:00Z","duration_ms":980}
+{"provider":"anthropic","model":"claude-3-5-sonnet","input_tokens":6000,"output_tokens":3000,"timestamp":"2026-02-02T22:30:00Z"}
+{"provider":"mistral","model":"mistral-large","input_tokens":1500,"output_tokens":700,"timestamp":"2026-02-02T23:00:00Z","duration_ms":800}
+{ malformed line - the parser skips this and keeps going
+{"provider":"openai","model":"gpt-4o-mini","input_tokens":15000,"output_tokens":6000,"timestamp":"2026-02-03T07:05:00Z","duration_ms":510}

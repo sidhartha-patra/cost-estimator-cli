@@ -1,0 +1,27 @@
+# Binaries
+/cost-estimator
+/cost-estimator.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test / coverage artifacts
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Dependency vendoring (not used, but ignore if added)
+/vendor/
+
+# Editor / OS noise
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

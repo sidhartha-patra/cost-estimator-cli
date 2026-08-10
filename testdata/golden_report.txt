@@ -1,0 +1,47 @@
+LLM Cost & Usage Report
+=======================
+
+Summary
+-------
+Records processed   : 9
+Malformed lines     : 2
+Unpriced records    : 1
+Total input tokens  : 23,200
+Total output tokens : 12,150
+Total cost (USD)    : $0.0992
+Time range (UTC)    : 2026-01-01T10:00:00Z .. 2026-01-03T15:00:00Z
+
+Cost & Usage by Provider
+------------------------
+Provider   Requests  Input Tokens  Output Tokens  Cost (USD)
+--------   --------  ------------  -------------  ----------
+anthropic         2         5,500          2,800     $0.0585
+cohere            1         1,000          1,000     $0.0000
+openai            6        16,700          8,350     $0.0406
+
+Cost & Usage by Model
+---------------------
+Model                        Requests  Input Tokens  Output Tokens  Cost (USD)
+-----                        --------  ------------  -------------  ----------
+anthropic/claude-3-5-sonnet         2         5,500          2,800     $0.0585
+cohere/command-r *                  1         1,000          1,000     $0.0000
+openai/gpt-4o                       4         4,700          2,350     $0.0353
+openai/gpt-4o-mini                  2        12,000          6,000     $0.0054
+* No pricing entry found; cost counted as $0.0000. Add the model to your pricing file.
+
+Daily Cost Trend (UTC)
+----------------------
+Date        Requests  Input Tokens  Output Tokens  Cost (USD)
+----        --------  ------------  -------------  ----------
+2026-01-01         3         4,500          2,300     $0.0249
+2026-01-02         3         7,500          3,750     $0.0682
+2026-01-03         3        11,200          6,100     $0.0060
+
+Latency by Model (ms)
+---------------------
+Model                        Samples   p50   p95   p99
+-----                        -------   ---   ---   ---
+anthropic/claude-3-5-sonnet        1  2500  2500  2500
+cohere/command-r                   1   600   600   600
+openai/gpt-4o                      4   900  1800  1800
+openai/gpt-4o-mini                 2   300   450   450

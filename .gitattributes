@@ -1,0 +1,17 @@
+# Normalize all text files to LF in the repository and on checkout so that the
+# golden-file test produces identical bytes on every platform (Linux CI,
+# macOS, Windows).
+* text=auto eol=lf
+
+*.go     text eol=lf
+*.mod    text eol=lf
+*.sum    text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.json   text eol=lf
+*.jsonl  text eol=lf
+*.txt    text eol=lf
+
+# The golden report is compared byte-for-byte; it must always be LF.
+testdata/golden_report.txt text eol=lf

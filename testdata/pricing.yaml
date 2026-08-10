@@ -1,0 +1,22 @@
+# Example LLM pricing table for cost-estimator.
+#
+# DISCLAIMER: These are ILLUSTRATIVE example prices for demonstration only.
+# They are NOT guaranteed to match any provider's current, real-world pricing.
+# You MUST replace these with the rates from your provider agreements and keep
+# them up to date. Prices are in USD per 1,000 tokens.
+#
+# Format:
+#   models:
+#     <provider>/<model>:
+#       input_price_per_1k_tokens:  <float>
+#       output_price_per_1k_tokens: <float>
+models:
+  openai/gpt-4o:
+    input_price_per_1k_tokens: 0.0025
+    output_price_per_1k_tokens: 0.01
+  openai/gpt-4o-mini:
+    input_price_per_1k_tokens: 0.00015
+    output_price_per_1k_tokens: 0.0006
+  anthropic/claude-3-5-sonnet:
+    input_price_per_1k_tokens: 0.003
+    output_price_per_1k_tokens: 0.015
